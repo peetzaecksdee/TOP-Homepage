@@ -7,6 +7,7 @@
 body {
   width: 100vw;
   color: white;
+  background-color: #161616;
   font-family: Nunito;
 }
 
@@ -19,6 +20,19 @@ body {
   display: flex;
   align-items: center;
   margin: 4rem;
+}
+
+.about picture {
+  position: relative;
+}
+
+.about picture .text {
+  position: absolute;
+  bottom: 8px;
+  left: 2px;
+  width: 40rem;
+  text-align: center;
+  font-size: 3rem;
 }
 
 .about img {
