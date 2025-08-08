@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  color: white;
+  font-family: Nunito;
+}
+
+.container {
+  margin: 0 auto;
+  width: 80%;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  margin: 4rem;
+}
+
+.about img {
+  width: 40rem;
+}
+
+.about div {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 30rem;
+  height: 20rem;
+  background-color: #314a8d;
+  padding: 1rem;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 2rem;
+}
